@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Profnix Global — Design Tokens
+   Palette: Deep Futuristic Teal/Emerald, Crisp White, Neon Green,
+            Turquoise, Cyan, Electric Blue, and Violet-Purple Gradients
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces (Light & Deep Teal/Emerald Dark) */
+  --bg-page: #ffffff;
+  --bg-surface: #f3f8f7;
+  --bg-surface-elevated: #ffffff;
+
+  /* Dark Teal / Emerald Obsidian Scale (replaces all legacy navy tones) */
+  --bg-dark-950: #030e0d;
+  --bg-dark-900: #051715;
+  --bg-dark-800: #082420;
+  --bg-dark-700: #0e342f;
+
+  /* Legacy variable aliases mapped to Dark Teal/Emerald so zero navy remains */
+  --bg-navy-950: var(--bg-dark-950);
+  --bg-navy-900: var(--bg-dark-900);
+  --bg-navy-800: var(--bg-dark-800);
+  --bg-navy-700: var(--bg-dark-700);
+
+  --bg-tint-blue: #eaf9f6;
+  --bg-tint-gold: #f1effe;
+
+  /* Ink / Typography Colors */
+  --ink-primary: #061a18;
+  --ink-charcoal: #142c29;
+  --ink-secondary: #435c58;
+  --ink-muted: #627b77;
+  --ink-on-navy: #f5fbfa;
+  --ink-on-navy-muted: #9ab9b4;
+
+  /* Vibrant Spectrum Accents */
+  --accent-neon: #2af5b8;
+  --accent-turquoise: #1fe2cf;
+  --accent-cyan: #2bc9f6;
+  --accent-sky: #4f9cff;
+  --accent-purple: #9b7bff;
+
+  /* Primary Functional Accents */
+  --accent-blue: #0d9488;
+  --accent-blue-hover: #0f766e;
+  --accent-blue-soft: rgba(31, 226, 207, 0.14);
+  --accent-gold: #2af5b8;
+  --accent-gold-light: #5ef7cb;
+  --accent-gold-dark: #0d9488;
+  --accent-gold-soft: rgba(42, 245, 184, 0.14);
+
+  /* Signature Multi-Stop Gradients (Inspired by Reference Image 2) */
+  --grad-spectrum: linear-gradient(94deg, #2af5b8 0%, #24d7d6 34%, #4f9cff 68%, #a176ff 100%);
+  --grad-pill: linear-gradient(92deg, #2af5b8 0%, #34d3e9 46%, #947aff 100%);
+  --grad-pill-hover: linear-gradient(92deg, #47f8c3 0%, #4addf1 46%, #a38dff 100%);
+  --grad-border: linear-gradient(90deg, #2af5b8, #2bc9f6, #9b7bff);
+
+  /* Semantic Status Colors */
+  --status-live: #059669;
+  --status-live-bg: rgba(16, 185, 129, 0.12);
+  --status-delayed: #b45309;
+  --status-delayed-bg: rgba(217, 119, 6, 0.12);
+  --status-ref: #0284c7;
+  --status-ref-bg: rgba(14, 165, 233, 0.12);
+  --status-closed: #475569;
+  --status-closed-bg: rgba(100, 116, 139, 0.14);
+  --status-unavailable: #64748b;
+  --status-unavailable-bg: rgba(100, 116, 139, 0.1);
+
+  /* Market Trend Colors */
+  --up: #047857;
+  --up-bright: #2af5b8;
+  --up-bg: rgba(16, 185, 129, 0.11);
+  --down: #be123c;
+  --down-bright: #fb7185;
+  --down-bg: rgba(244, 63, 94, 0.1);
+
+  /* Borders */
+  --border-subtle: #dde9e7;
+  --border-strong: #bfd2cf;
+  --border-navy: rgba(164, 244, 224, 0.12);
+  --border-navy-strong: rgba(164, 244, 224, 0.24);
+
+  /* Typography */
+  --font-display: 'Schibsted Grotesk', 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 11px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(4, 22, 19, 0.05);
+  --shadow-md: 0 12px 30px -10px rgba(4, 22, 19, 0.12), 0 2px 6px rgba(4, 22, 19, 0.04);
+  --shadow-lg: 0 26px 64px -20px rgba(4, 22, 19, 0.24);
+  --shadow-blue: 0 12px 32px -8px rgba(36, 215, 214, 0.42), 0 6px 20px -8px rgba(155, 123, 255, 0.35);
+
+  /* Layout */
+  --container-max: 1280px;
+  --nav-height: 76px;
+  --ticker-height: 40px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms var(--ease-out);
+  --t-base: 260ms var(--ease-out);
+  --t-slow: 520ms var(--ease-out);
+}

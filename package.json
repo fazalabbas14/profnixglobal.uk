@@ -1,0 +1,38 @@
+{
+  "name": "profnixglobal-cloudflare",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Profnix Global Next.js application with Cloudflare-hosted app and private SMTP mailer Worker.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:worker": "opennextjs-cloudflare build",
+    "preview": "npm run build:worker && wrangler dev -c wrangler.jsonc -c mail-worker/wrangler.jsonc",
+    "deploy:mailer": "wrangler deploy --config mail-worker/wrangler.jsonc",
+    "deploy": "npm run build:worker && wrangler deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "db:create": "wrangler d1 create profnixglobal-db",
+    "db:migrate:local": "wrangler d1 migrations apply profnixglobal-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply profnixglobal-db --remote"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "next": "^16.5.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "recharts": "^2.15.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "^1.21.2",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.56.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "type": "module"
+}

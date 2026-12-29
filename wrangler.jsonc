@@ -1,0 +1,38 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "profnixglobal-uk",
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2026-12-21",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"workers_dev": true,
+	"preview_urls": true,
+	"upload_source_maps": true,
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"NODE_ENV": "production",
+		"MARKET_CACHE_TTL_MS": "15000",
+		"HISTORY_CACHE_TTL_MS": "300000",
+		"REQUEST_TIMEOUT_MS": "8000"
+	},
+	"d1_databases": [
+		  {
+		    "binding": "DB",
+		    "database_name": "profnixglobal-db",
+		    "database_id": "f4d5ab90-ad88-4305-b637-1806d2c774f2"
+		  }
+	],
+	"services": [
+		{
+			"binding": "MAILER",
+			"service": "profnixglobal-mailer"
+		}
+	]
+}
