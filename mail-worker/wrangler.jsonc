@@ -5,11 +5,16 @@
   "compatibility_date": "2026-12-21",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": false,
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "support@profnixglobal.uk",
+      "remote": true
+    }
+  ],
   "vars": {
-    "SMTP_HOST": "smtp.hostinger.com",
-    "SMTP_PORT": "465",
-    "SMTP_USER": "support@profnixglobal.uk",
-    "SMTP_FROM": "Profnix Global <support@profnixglobal.uk>",
+    "EMAIL_FROM": "support@profnixglobal.uk",
+    "EMAIL_FROM_NAME": "Profnix Global",
     "CONTACT_RECIPIENT_EMAIL": "support@profnixglobal.uk"
   }
 }
