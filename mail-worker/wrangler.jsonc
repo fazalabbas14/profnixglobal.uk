@@ -1,4 +1,13 @@
 {
+  "preview_urls": true,
+  "observability": {
+    "logs": {
+      "enabled": true
+    },
+    "issues": {
+      "enabled": false
+    },
+  },  
   "$schema": "../node_modules/wrangler/config-schema.json",
   "name": "profnixglobal-mailer",
   "main": "src/index.ts",
